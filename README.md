@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_nanazip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 NanaZip 2026 is the current release of M2Team's 7-Zip derivative, built for Windows 10 and 11 rather than for every Windows version since XP. Version 7.0.1935.0, published on 18 December 2026, carries the 2612.1 build tag and the Apache-2.0 License, with the source on GitHub. The 7-Zip engine underneath is the familiar one: 7z, ZIP, TAR, GZ, BZ2, XZ, LZ4, LZ5, Zstandard, Brotli and ISO are handled natively, archives such as RAR, CAB, WIM and MSI open for extraction, and the command line and archive format compatibility match upstream.
@@ -25,7 +25,7 @@ What changes is the shell side. NanaZip registers a real Windows 11 top level co
 ![Windows 11 context menu with the NanaZip section open showing Open archive, Test archive, Extract files, Extract Here and Add to archive](screenshots/nanazip-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_nanazip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -131,7 +131,7 @@ Use the download button on this page — it opens the NanaZip 2026 7.0.1935.0 of
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_nanazip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
