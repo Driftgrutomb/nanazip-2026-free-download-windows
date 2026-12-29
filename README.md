@@ -30,7 +30,6 @@ What changes is the shell side. NanaZip registers a real Windows 11 top level co
 
 ## Features
 
-
 - **Windows 11 context menu:** A top level entry in the modern Windows 11 menu opens Extract Here, Extract files, Extract to folder, Add to archive and Test archive without expanding Show more options.
 - **7-Zip compatible engine:** The core keeps 7-Zip's archive handling and command line syntax, so 7z, ZIP, TAR, GZ, BZ2, XZ, LZ4, LZ5, Zstandard, Brotli and ISO archives behave the way they always did.
 - **Extraction from many formats:** RAR, CAB, WIM, MSI, DMG, VHD, VHDX, EXT and other formats can be listed and extracted, including RAR and ISO images.
@@ -125,7 +124,6 @@ Use the download button on this page — it opens the NanaZip 2026 7.0.1935.0 of
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -133,9 +131,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_nanazip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: nanazip 2026 · nanazip 2026 free download · nanazip 2026 full version · nanazip 2026 offline installer · nanazip 2026 windows 11 · nanazip 2026 windows 10 · nanazip 2026 setup · nanazip 2026 x64*
 
 ## Credits
 
